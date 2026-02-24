@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
@@ -10,6 +10,196 @@
     <script type="module" src="script.js"></script>
   </head>
   <body>
-
+    <main>
+      <section class="toggles">
+        <div class="toggle-bar">
+          <button
+            aria-pressed="false"
+            class="light-toggle"
+            aria-label="Toggle lights"
+          >
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              fill="none"
+              viewBox="0 0 24 24"
+              stroke-width="1.5"
+              stroke="currentColor"
+              class="size-6"
+            >
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                d="M12 18v-5.25m0 0a6.01 6.01 0 0 0 1.5-.189m-1.5.189a6.01 6.01 0 0 1-1.5-.189m3.75 7.478a12.06 12.06 0 0 1-4.5 0m3.75 2.383a14.406 14.406 0 0 1-3 0M14.25 18v-.192c0-.983.658-1.823 1.508-2.316a7.5 7.5 0 1 0-7.517 0c.85.493 1.509 1.333 1.509 2.316V18"
+              />
+            </svg>
+            <span></span>
+            <svg
+              viewBox="1.5 5 24 24"
+              fill="none"
+              xmlns="http://www.w3.org/2000/svg"
+            >
+              <path
+                d="M13.4419 22.9905V17.7405M13.4419 17.7405C13.9479 17.7409 14.4519 17.6774 14.9419 17.5515M13.4419 17.7405C12.9359 17.7409 12.432 17.6774 11.9419 17.5515M15.6919 25.0295C14.2052 25.3118 12.6786 25.3118 11.1919 25.0295M14.9419 27.4125C13.9446 27.5169 12.9392 27.5169 11.9419 27.4125M15.6919 22.9905V22.7985C15.6919 21.8155 16.3499 20.9755 17.1999 20.4825C18.6279 19.6555 19.7433 18.3807 20.3733 16.8555C21.0033 15.3303 21.1127 13.64 20.6846 12.0463C20.2564 10.4526 19.3147 9.04467 18.0052 8.04054C16.6957 7.03641 15.0916 6.49219 13.4414 6.49219C11.7912 6.49219 10.1871 7.03641 8.87765 8.04054C7.56815 9.04467 6.62638 10.4526 6.19824 12.0463C5.7701 13.64 5.8795 15.3303 6.5095 16.8555C7.13949 18.3807 8.2549 19.6555 9.68291 20.4825C10.5329 20.9755 11.1919 21.8155 11.1919 22.7985V22.9905"
+                stroke="currentColor"
+                stroke-width="1.5"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+              <rect
+                y="12.7656"
+                width="4.0327"
+                height="1.34423"
+                rx="0.5"
+                fill="currentColor"
+              />
+              <rect
+                x="22.8516"
+                y="12.7656"
+                width="4.0327"
+                height="1.34423"
+                rx="0.5"
+                fill="currentColor"
+              />
+              <rect
+                x="12.7695"
+                y="4.03125"
+                width="4.0327"
+                height="1.34423"
+                rx="0.5"
+                transform="rotate(-90 12.7695 4.03125)"
+                fill="currentColor"
+              />
+              <rect
+                x="4.40625"
+                y="3.46094"
+                width="4.0327"
+                height="1.34423"
+                rx="0.5"
+                transform="rotate(45 4.40625 3.46094)"
+                fill="currentColor"
+              />
+              <rect
+                x="20.5703"
+                y="19.625"
+                width="4.0327"
+                height="1.34423"
+                rx="0.5"
+                transform="rotate(45 20.5703 19.625)"
+                fill="currentColor"
+              />
+              <rect
+                x="3.46094"
+                y="22.4688"
+                width="4.0327"
+                height="1.34423"
+                rx="0.5"
+                transform="rotate(-45 3.46094 22.4688)"
+                fill="currentColor"
+              />
+              <rect
+                x="19.6211"
+                y="6.3125"
+                width="4.0327"
+                height="1.34423"
+                rx="0.5"
+                transform="rotate(-45 19.6211 6.3125)"
+                fill="currentColor"
+              />
+            </svg>
+          </button>
+          <button
+            aria-pressed="true"
+            class="theme-toggle"
+            aria-label="Toggle theme"
+          >
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              viewBox="0 0 24 24"
+              fill="currentColor"
+              class="size-6"
+            >
+              <path
+                fill-rule="evenodd"
+                d="M9.528 1.718a.75.75 0 0 1 .162.819A8.97 8.97 0 0 0 9 6a9 9 0 0 0 9 9 8.97 8.97 0 0 0 3.463-.69.75.75 0 0 1 .981.98 10.503 10.503 0 0 1-9.694 6.46c-5.799 0-10.5-4.7-10.5-10.5 0-4.368 2.667-8.112 6.46-9.694a.75.75 0 0 1 .818.162Z"
+                clip-rule="evenodd"
+              />
+            </svg>
+            <span></span>
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              viewBox="0 0 24 24"
+              fill="currentColor"
+              class="size-6"
+            >
+              <path
+                d="M12 2.25a.75.75 0 0 1 .75.75v2.25a.75.75 0 0 1-1.5 0V3a.75.75 0 0 1 .75-.75ZM7.5 12a4.5 4.5 0 1 1 9 0 4.5 4.5 0 0 1-9 0ZM18.894 6.166a.75.75 0 0 0-1.06-1.06l-1.591 1.59a.75.75 0 1 0 1.06 1.061l1.591-1.59ZM21.75 12a.75.75 0 0 1-.75.75h-2.25a.75.75 0 0 1 0-1.5H21a.75.75 0 0 1 .75.75ZM17.834 18.894a.75.75 0 0 0 1.06-1.06l-1.59-1.591a.75.75 0 1 0-1.061 1.06l1.59 1.591ZM12 18a.75.75 0 0 1 .75.75V21a.75.75 0 0 1-1.5 0v-2.25A.75.75 0 0 1 12 18ZM7.758 17.303a.75.75 0 0 0-1.061-1.06l-1.591 1.59a.75.75 0 0 0 1.06 1.061l1.591-1.59ZM6 12a.75.75 0 0 1-.75.75H3a.75.75 0 0 1 0-1.5h2.25A.75.75 0 0 1 6 12ZM6.697 7.757a.75.75 0 0 0 1.06-1.06l-1.59-1.591a.75.75 0 0 0-1.061 1.06l1.59 1.591Z"
+              />
+            </svg>
+          </button>
+        </div>
+      </section>
+      <section>
+        <article>
+          <figure>
+            <img
+              alt=""
+              data-dark-off="https://assets.codepen.io/605876/lamp-couch-dark-off_1.png?width=460&height=460&format=auto&quality=75"
+              data-dark-on="https://assets.codepen.io/605876/lamp-couch-dark-on_1.png?width=460&height=460&format=auto&quality=75"
+              data-light-off="https://assets.codepen.io/605876/lamp-couch-light-off_1.png?width=460&height=460&format=auto&quality=75"
+              data-light-on="https://assets.codepen.io/605876/lamp-couch-light-on_1.png?width=460&height=460&format=auto&quality=75"
+              src="https://assets.codepen.io/605876/lamp-couch-light-off_1.png?width=460&height=460&format=auto&quality=75"
+            />
+          </figure>
+          <h2>The Couch Lamp</h2>
+          <p>From $1,200.00</p>
+          <a href="#" aria-label="View product"></a>
+        </article>
+        <article>
+          <figure>
+            <img
+              alt=""
+              data-dark-off="https://assets.codepen.io/605876/lamp-dining-dark-off_1.png?width=460&height=460&format=auto&quality=75"
+              data-dark-on="https://assets.codepen.io/605876/lamp-dining-dark-on_1.png?width=460&height=460&format=auto&quality=75"
+              data-light-off="https://assets.codepen.io/605876/lamp-dining-light-off_1.png?width=460&height=460&format=auto&quality=75"
+              data-light-on="https://assets.codepen.io/605876/lamp-dining-light-on_1.png?width=460&height=460&format=auto&quality=75"
+              src="https://assets.codepen.io/605876/lamp-dining-light-off_1.png?width=460&height=460&format=auto&quality=75"
+            />
+          </figure>
+          <h2>The Dining Lamp</h2>
+          <p>From $3,800.00</p>
+          <a href="#" aria-label="View product"></a>
+        </article>
+        <article>
+          <figure>
+            <img
+              alt=""
+              data-dark-off="https://assets.codepen.io/605876/lamp-desk-dark-off_1.png?width=460&height=460&format=auto&quality=75"
+              data-dark-on="https://assets.codepen.io/605876/lamp-desk-dark-on_1.png?width=460&height=460&format=auto&quality=75"
+              data-light-off="https://assets.codepen.io/605876/lamp-desk-light-off_1.png?width=460&height=460&format=auto&quality=75"
+              data-light-on="https://assets.codepen.io/605876/lamp-desk-light-on_1.png?width=460&height=460&format=auto&quality=75"
+              src="https://assets.codepen.io/605876/lamp-desk-light-off_1.png?width=460&height=460&format=auto&quality=75"
+            />
+          </figure>
+          <h2>The Desk Lamp</h2>
+          <p>From $800.00</p>
+          <a href="#" aria-label="View product"></a>
+        </article>
+        <article>
+          <figure>
+            <img
+              alt=""
+              data-dark-off="https://assets.codepen.io/605876/lamp-lounge-dark-off_1.png?width=460&height=460&format=auto&quality=75"
+              data-dark-on="https://assets.codepen.io/605876/lamp-lounge-dark-on_1.png?width=460&height=460&format=auto&quality=75"
+              data-light-off="https://assets.codepen.io/605876/lamp-lounge-light-off_1.png?width=460&height=460&format=auto&quality=75"
+              data-light-on="https://assets.codepen.io/605876/lamp-lounge-light-on_1.png?width=460&height=460&format=auto&quality=75"
+              src="https://assets.codepen.io/605876/lamp-lounge-light-off_1.png?width=460&height=460&format=auto&quality=75"
+            />
+          </figure>
+          <h2>The Lounge Lamp</h2>
+          <p>From $2,350.00</p>
+          <a href="#" aria-label="View product"></a>
+        </article>
+      </section>
+    </main>
   </body>
 </html>
