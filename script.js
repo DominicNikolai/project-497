@@ -1,7 +1,5 @@
 document.documentElement.dataset.theme = 'light'
 document.documentElement.dataset.lights = 'off'
-
-
 const themeToggle = document.querySelector('.theme-toggle')
 const lightToggle = document.querySelector('.light-toggle')
 const productImages = document.querySelectorAll('article img')
